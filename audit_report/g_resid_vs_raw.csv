@@ -1,0 +1,17 @@
+resid,raw,resid_H,resid_temp_ratio,resid_ks,raw_H,raw_temp_ratio,raw_ks,verdict,resid_score,raw_score
+kin_gs_mean_resid,kin_gs_mean,321.1,0.648,0.1758,,,,RAW,2818.7,
+kin_gs_std_resid,kin_gs_std,109.0,0.777,0.079,,,,RAW,1775.7,
+kin_gs_max_resid,kin_gs_max,,,,162.8,0.947,0.0778,RAW,,2209.7
+kin_gs_median_resid,kin_gs_median,786.4,0.249,0.1257,,,,RAW,25125.2,
+kin_gs_p05_resid,kin_gs_p05,442.0,0.391,0.0945,,,,RAW,11962.3,
+kin_gs_p95_resid,kin_gs_p95,,,,380.7,0.545,0.1173,RAW,,5955.1
+kin_gs_iqr_resid,kin_gs_iqr,43.2,0.508,0.1268,189.5,0.575,0.039,RAW,670.7,8450.4
+kin_step_mean_m_resid,kin_step_mean_m,655.7,0.181,0.1292,,,,RAW,28039.1,
+kin_alt_mean_resid,kin_alt_mean,372.3,0.349,0.059,,,,RAW,18080.7,
+kin_min_z_resid,kin_min_z,129.6,0.681,0.0646,,,,RAW,2946.0,
+rcs_db_p25_resid,rcs_db_p25,539.9,0.196,0.0643,,,,RAW,42839.7,
+rcs_db_p75_resid,rcs_db_p75,528.0,0.249,0.0695,,,,RAW,30510.5,
+rcs_db_max_resid,rcs_db_max,369.2,0.453,0.1083,,,,RAW,7525.5,
+rcs_db_min_resid,rcs_db_min,,,,437.3,0.151,0.0218,RAW,,132845.3
+kin_alt_mean_resid_resid,kin_alt_mean_resid,,,,372.3,0.349,0.059,RAW,,18080.7
+kin_frac_above_200m_resid_resid,kin_frac_above_200m_resid,,,,144.0,0.132,0.3715,RAW,,2936.5

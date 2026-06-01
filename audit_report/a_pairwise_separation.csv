@@ -1,0 +1,1221 @@
+feature,class_1,class_2,cohens_d,effect
+priv_is_flock,Birds of Prey,Geese,-1.019,large
+priv_is_flock,Birds of Prey,Pigeons,-0.587,medium
+priv_is_flock,Birds of Prey,Songbirds,-0.663,medium
+priv_is_flock,Birds of Prey,Waders,-0.577,medium
+priv_is_flock,Clutter,Geese,-0.892,large
+priv_is_flock,Clutter,Songbirds,-0.617,medium
+priv_is_flock,Cormorants,Geese,-0.731,medium
+priv_is_flock,Cormorants,Songbirds,-0.562,medium
+priv_is_flock,Ducks,Geese,-0.804,large
+priv_is_flock,Ducks,Songbirds,-0.59,medium
+priv_is_flock,Geese,Gulls,0.683,medium
+kin_alt_dominant_freq,Birds of Prey,Clutter,-1.122,large
+kin_alt_dominant_freq,Birds of Prey,Pigeons,-0.761,medium
+kin_alt_dominant_freq,Clutter,Cormorants,1.426,large
+kin_alt_dominant_freq,Clutter,Ducks,1.025,large
+kin_alt_dominant_freq,Clutter,Geese,1.518,large
+kin_alt_dominant_freq,Clutter,Gulls,1.392,large
+kin_alt_dominant_freq,Clutter,Songbirds,0.569,medium
+kin_alt_dominant_freq,Clutter,Waders,0.945,large
+kin_alt_dominant_freq,Cormorants,Pigeons,-0.949,large
+kin_alt_dominant_freq,Cormorants,Songbirds,-0.611,medium
+kin_alt_dominant_freq,Ducks,Pigeons,-0.619,medium
+kin_alt_dominant_freq,Geese,Pigeons,-1.066,large
+kin_alt_dominant_freq,Geese,Songbirds,-0.719,medium
+kin_alt_dominant_freq,Gulls,Pigeons,-1.015,large
+kin_alt_dominant_freq,Gulls,Songbirds,-0.697,medium
+kin_alt_dominant_freq,Pigeons,Waders,0.577,medium
+kin_alt_zscore_range,Birds of Prey,Clutter,0.811,large
+kin_alt_zscore_range,Clutter,Cormorants,-1.113,large
+kin_alt_zscore_range,Clutter,Ducks,-0.566,medium
+kin_alt_zscore_range,Clutter,Geese,-0.85,large
+kin_alt_zscore_range,Clutter,Gulls,-0.864,large
+kin_alt_zscore_range,Clutter,Waders,-0.734,medium
+kin_alt_zscore_range,Cormorants,Ducks,0.681,medium
+kin_alt_zscore_range,Cormorants,Pigeons,0.746,medium
+kin_alt_zscore_range,Cormorants,Songbirds,0.757,medium
+kin_alt_zscore_range,Geese,Songbirds,0.501,medium
+kin_alt_zscore_range,Gulls,Pigeons,0.517,medium
+kin_alt_zscore_range,Gulls,Songbirds,0.508,medium
+rcs_db_p05,Birds of Prey,Clutter,-2.728,large
+rcs_db_p05,Birds of Prey,Cormorants,-1.284,large
+rcs_db_p05,Birds of Prey,Ducks,-1.391,large
+rcs_db_p05,Birds of Prey,Geese,-2.318,large
+rcs_db_p05,Birds of Prey,Pigeons,-1.151,large
+rcs_db_p05,Birds of Prey,Waders,-1.082,large
+rcs_db_p05,Clutter,Cormorants,1.675,large
+rcs_db_p05,Clutter,Ducks,1.689,large
+rcs_db_p05,Clutter,Geese,0.773,medium
+rcs_db_p05,Clutter,Gulls,3.918,large
+rcs_db_p05,Clutter,Pigeons,1.722,large
+rcs_db_p05,Clutter,Songbirds,2.756,large
+rcs_db_p05,Clutter,Waders,1.582,large
+rcs_db_p05,Cormorants,Geese,-1.181,large
+rcs_db_p05,Cormorants,Gulls,0.711,medium
+rcs_db_p05,Cormorants,Songbirds,0.519,medium
+rcs_db_p05,Ducks,Geese,-1.132,large
+rcs_db_p05,Ducks,Gulls,0.855,large
+rcs_db_p05,Ducks,Songbirds,0.629,medium
+rcs_db_p05,Geese,Gulls,2.553,large
+rcs_db_p05,Geese,Pigeons,1.036,large
+rcs_db_p05,Geese,Songbirds,1.848,large
+rcs_db_p05,Geese,Waders,0.905,large
+rcs_db_p05,Gulls,Pigeons,-0.929,large
+rcs_db_p05,Gulls,Waders,-0.989,large
+rcs_db_p05,Pigeons,Songbirds,0.686,medium
+rcs_db_p05,Songbirds,Waders,-0.722,medium
+priv_radar_size_ordinal,Birds of Prey,Clutter,-2.976,large
+priv_radar_size_ordinal,Birds of Prey,Cormorants,-2.154,large
+priv_radar_size_ordinal,Birds of Prey,Ducks,-1.63,large
+priv_radar_size_ordinal,Birds of Prey,Geese,-3.518,large
+priv_radar_size_ordinal,Birds of Prey,Gulls,-0.509,medium
+priv_radar_size_ordinal,Birds of Prey,Pigeons,-1.387,large
+priv_radar_size_ordinal,Birds of Prey,Songbirds,-0.786,medium
+priv_radar_size_ordinal,Birds of Prey,Waders,-1.07,large
+priv_radar_size_ordinal,Clutter,Ducks,0.649,medium
+priv_radar_size_ordinal,Clutter,Geese,-0.64,medium
+priv_radar_size_ordinal,Clutter,Gulls,0.977,large
+priv_radar_size_ordinal,Clutter,Waders,0.651,medium
+priv_radar_size_ordinal,Cormorants,Geese,-0.937,large
+priv_radar_size_ordinal,Cormorants,Gulls,0.657,medium
+priv_radar_size_ordinal,Ducks,Geese,-1.164,large
+priv_radar_size_ordinal,Geese,Gulls,1.435,large
+priv_radar_size_ordinal,Geese,Pigeons,0.748,medium
+priv_radar_size_ordinal,Geese,Songbirds,0.824,large
+priv_radar_size_ordinal,Geese,Waders,1.11,large
+priv_radar_size_ordinal,Gulls,Pigeons,-0.669,medium
+kin_accel_mean,Clutter,Gulls,0.666,medium
+kin_accel_mean,Ducks,Gulls,0.669,medium
+kin_gs_autocorr_lag1,Birds of Prey,Clutter,0.744,medium
+kin_gs_autocorr_lag1,Birds of Prey,Cormorants,0.692,medium
+kin_gs_autocorr_lag1,Birds of Prey,Geese,0.544,medium
+kin_gs_autocorr_lag1,Birds of Prey,Pigeons,0.688,medium
+kin_gs_autocorr_lag1,Birds of Prey,Songbirds,0.809,large
+kin_gs_autocorr_lag1,Birds of Prey,Waders,0.725,medium
+kin_gs_autocorr_lag1,Clutter,Ducks,-0.521,medium
+kin_gs_autocorr_lag1,Ducks,Songbirds,0.537,medium
+kin_alt_mean_resid,Birds of Prey,Ducks,0.581,medium
+kin_alt_mean_resid,Birds of Prey,Songbirds,0.781,medium
+kin_alt_mean_resid,Clutter,Cormorants,0.625,medium
+kin_alt_mean_resid,Clutter,Ducks,1.04,large
+kin_alt_mean_resid,Clutter,Gulls,0.752,medium
+kin_alt_mean_resid,Clutter,Pigeons,0.994,large
+kin_alt_mean_resid,Clutter,Songbirds,1.488,large
+kin_alt_mean_resid,Cormorants,Geese,-0.569,medium
+kin_alt_mean_resid,Cormorants,Songbirds,0.536,medium
+kin_alt_mean_resid,Ducks,Geese,-0.914,large
+kin_alt_mean_resid,Ducks,Gulls,-0.709,medium
+kin_alt_mean_resid,Ducks,Waders,-0.696,medium
+kin_alt_mean_resid,Geese,Gulls,0.792,medium
+kin_alt_mean_resid,Geese,Pigeons,0.886,large
+kin_alt_mean_resid,Geese,Songbirds,1.411,large
+kin_alt_mean_resid,Gulls,Songbirds,0.7,medium
+kin_alt_mean_resid,Gulls,Waders,-0.868,large
+kin_alt_mean_resid,Pigeons,Waders,-0.675,medium
+kin_alt_mean_resid,Songbirds,Waders,-1.144,large
+kin_duration_s,Birds of Prey,Clutter,1.001,large
+kin_duration_s,Birds of Prey,Pigeons,0.967,large
+kin_duration_s,Birds of Prey,Songbirds,1.021,large
+kin_duration_s,Clutter,Cormorants,-1.798,large
+kin_duration_s,Clutter,Ducks,-0.922,large
+kin_duration_s,Clutter,Geese,-1.278,large
+kin_duration_s,Clutter,Gulls,-1.075,large
+kin_duration_s,Clutter,Songbirds,-0.594,medium
+kin_duration_s,Clutter,Waders,-1.018,large
+kin_duration_s,Cormorants,Ducks,0.641,medium
+kin_duration_s,Cormorants,Pigeons,1.665,large
+kin_duration_s,Cormorants,Songbirds,1.424,large
+kin_duration_s,Ducks,Geese,-0.557,medium
+kin_duration_s,Ducks,Gulls,-0.522,medium
+kin_duration_s,Ducks,Pigeons,0.746,medium
+kin_duration_s,Geese,Pigeons,1.233,large
+kin_duration_s,Geese,Songbirds,1.244,large
+kin_duration_s,Gulls,Pigeons,0.978,large
+kin_duration_s,Gulls,Songbirds,0.83,large
+kin_duration_s,Pigeons,Waders,-0.902,large
+kin_duration_s,Songbirds,Waders,-0.702,medium
+rcs_db_max_resid,Birds of Prey,Clutter,-2.338,large
+rcs_db_max_resid,Birds of Prey,Cormorants,-1.351,large
+rcs_db_max_resid,Birds of Prey,Ducks,-1.211,large
+rcs_db_max_resid,Birds of Prey,Geese,-2.102,large
+rcs_db_max_resid,Birds of Prey,Pigeons,-0.622,medium
+rcs_db_max_resid,Birds of Prey,Waders,-0.932,large
+rcs_db_max_resid,Clutter,Cormorants,1.01,large
+rcs_db_max_resid,Clutter,Ducks,1.164,large
+rcs_db_max_resid,Clutter,Geese,0.603,medium
+rcs_db_max_resid,Clutter,Gulls,2.133,large
+rcs_db_max_resid,Clutter,Pigeons,1.268,large
+rcs_db_max_resid,Clutter,Songbirds,1.889,large
+rcs_db_max_resid,Clutter,Waders,1.345,large
+rcs_db_max_resid,Cormorants,Geese,-0.599,medium
+rcs_db_max_resid,Cormorants,Gulls,0.842,large
+rcs_db_max_resid,Cormorants,Songbirds,0.88,large
+rcs_db_max_resid,Ducks,Geese,-0.757,medium
+rcs_db_max_resid,Ducks,Gulls,0.693,medium
+rcs_db_max_resid,Ducks,Songbirds,0.769,medium
+rcs_db_max_resid,Geese,Gulls,1.469,large
+rcs_db_max_resid,Geese,Pigeons,0.868,large
+rcs_db_max_resid,Geese,Songbirds,1.401,large
+rcs_db_max_resid,Geese,Waders,0.902,large
+rcs_db_max_resid,Songbirds,Waders,-0.608,medium
+kin_climb_zscore_range,Birds of Prey,Clutter,1.269,large
+kin_climb_zscore_range,Birds of Prey,Pigeons,0.963,large
+kin_climb_zscore_range,Birds of Prey,Songbirds,0.944,large
+kin_climb_zscore_range,Clutter,Cormorants,-1.783,large
+kin_climb_zscore_range,Clutter,Ducks,-1.253,large
+kin_climb_zscore_range,Clutter,Geese,-1.561,large
+kin_climb_zscore_range,Clutter,Gulls,-1.356,large
+kin_climb_zscore_range,Clutter,Pigeons,-0.649,medium
+kin_climb_zscore_range,Clutter,Songbirds,-0.818,large
+kin_climb_zscore_range,Clutter,Waders,-1.217,large
+kin_climb_zscore_range,Cormorants,Ducks,0.537,medium
+kin_climb_zscore_range,Cormorants,Pigeons,1.399,large
+kin_climb_zscore_range,Cormorants,Songbirds,1.263,large
+kin_climb_zscore_range,Ducks,Geese,-0.604,medium
+kin_climb_zscore_range,Ducks,Pigeons,0.758,medium
+kin_climb_zscore_range,Ducks,Songbirds,0.517,medium
+kin_climb_zscore_range,Geese,Pigeons,1.284,large
+kin_climb_zscore_range,Geese,Songbirds,1.338,large
+kin_climb_zscore_range,Gulls,Pigeons,1.009,large
+kin_climb_zscore_range,Gulls,Songbirds,0.893,large
+kin_climb_zscore_range,Pigeons,Waders,-0.826,large
+kin_climb_zscore_range,Songbirds,Waders,-0.692,medium
+kin_alt_range,Birds of Prey,Pigeons,0.524,medium
+kin_alt_range,Birds of Prey,Songbirds,0.692,medium
+kin_alt_range,Clutter,Cormorants,0.721,medium
+kin_alt_range,Clutter,Ducks,0.819,large
+kin_alt_range,Clutter,Pigeons,0.956,large
+kin_alt_range,Clutter,Songbirds,1.175,large
+kin_alt_range,Cormorants,Geese,-0.507,medium
+kin_alt_range,Ducks,Geese,-0.602,medium
+kin_alt_range,Ducks,Gulls,-0.55,medium
+kin_alt_range,Ducks,Waders,-0.501,medium
+kin_alt_range,Geese,Pigeons,0.701,medium
+kin_alt_range,Geese,Songbirds,0.859,large
+kin_alt_range,Gulls,Pigeons,0.559,medium
+kin_alt_range,Gulls,Songbirds,0.634,medium
+kin_alt_range,Pigeons,Waders,-0.568,medium
+kin_alt_range,Songbirds,Waders,-0.706,medium
+kin_gs_dominant_freq,Birds of Prey,Clutter,-1.043,large
+kin_gs_dominant_freq,Birds of Prey,Ducks,-0.561,medium
+kin_gs_dominant_freq,Birds of Prey,Pigeons,-0.708,medium
+kin_gs_dominant_freq,Birds of Prey,Songbirds,-0.668,medium
+kin_gs_dominant_freq,Clutter,Cormorants,0.686,medium
+kin_gs_dominant_freq,Clutter,Geese,0.584,medium
+kin_gs_dominant_freq,Clutter,Gulls,0.679,medium
+rcs_db_p75_rel,Birds of Prey,Cormorants,-0.706,medium
+rcs_db_p75_rel,Birds of Prey,Ducks,-0.728,medium
+rcs_db_p75_rel,Clutter,Gulls,0.575,medium
+rcs_db_p75_rel,Cormorants,Gulls,0.578,medium
+rcs_db_p75_rel,Ducks,Gulls,0.645,medium
+kin_climb_kurtosis,Birds of Prey,Songbirds,0.611,medium
+kin_climb_kurtosis,Clutter,Cormorants,-0.649,medium
+kin_climb_kurtosis,Clutter,Geese,-0.769,medium
+kin_climb_kurtosis,Cormorants,Pigeons,0.851,large
+kin_climb_kurtosis,Cormorants,Songbirds,0.785,medium
+kin_climb_kurtosis,Ducks,Pigeons,0.578,medium
+kin_climb_kurtosis,Geese,Pigeons,0.872,large
+kin_climb_kurtosis,Geese,Songbirds,1.058,large
+rcs_spectral_flatness,Birds of Prey,Cormorants,0.741,medium
+rcs_spectral_flatness,Clutter,Cormorants,0.679,medium
+rcs_spectral_flatness,Cormorants,Pigeons,-0.551,medium
+rcs_spectral_flatness,Cormorants,Songbirds,-0.507,medium
+rcs_db_range,Birds of Prey,Cormorants,-0.799,medium
+rcs_db_range,Birds of Prey,Ducks,-0.56,medium
+rcs_db_range,Birds of Prey,Geese,-0.713,medium
+rcs_db_range,Clutter,Cormorants,-0.519,medium
+rcs_db_range,Cormorants,Gulls,0.536,medium
+rcs_db_range,Cormorants,Pigeons,0.726,medium
+rcs_db_range,Cormorants,Songbirds,0.929,large
+rcs_db_range,Cormorants,Waders,0.624,medium
+rcs_db_range,Ducks,Pigeons,0.507,medium
+rcs_db_range,Ducks,Songbirds,0.669,medium
+rcs_db_range,Geese,Pigeons,0.65,medium
+rcs_db_range,Geese,Songbirds,0.812,large
+rcs_db_range,Geese,Waders,0.524,medium
+rcs_autocorr_lag3,Birds of Prey,Clutter,0.536,medium
+rcs_autocorr_lag3,Birds of Prey,Geese,-0.803,large
+rcs_autocorr_lag3,Clutter,Cormorants,-0.829,large
+rcs_autocorr_lag3,Clutter,Ducks,-0.605,medium
+rcs_autocorr_lag3,Clutter,Geese,-1.19,large
+rcs_autocorr_lag3,Clutter,Gulls,-0.696,medium
+rcs_autocorr_lag3,Clutter,Waders,-0.595,medium
+rcs_autocorr_lag3,Cormorants,Songbirds,0.516,medium
+rcs_autocorr_lag3,Ducks,Geese,-0.54,medium
+rcs_autocorr_lag3,Geese,Gulls,0.603,medium
+rcs_autocorr_lag3,Geese,Pigeons,0.764,medium
+rcs_autocorr_lag3,Geese,Songbirds,0.809,large
+rcs_diff_std,Birds of Prey,Clutter,-0.68,medium
+rcs_diff_std,Clutter,Geese,0.639,medium
+rcs_diff_std,Clutter,Gulls,1.084,large
+rcs_diff_std,Clutter,Pigeons,0.516,medium
+rcs_diff_std,Clutter,Songbirds,0.7,medium
+rcs_diff_std,Clutter,Waders,0.734,medium
+kin_net_disp_m,Birds of Prey,Clutter,0.822,large
+kin_net_disp_m,Birds of Prey,Cormorants,-1.459,large
+kin_net_disp_m,Birds of Prey,Ducks,-0.62,medium
+kin_net_disp_m,Birds of Prey,Geese,-1.131,large
+kin_net_disp_m,Birds of Prey,Gulls,-0.796,medium
+kin_net_disp_m,Birds of Prey,Waders,-0.693,medium
+kin_net_disp_m,Clutter,Cormorants,-2.134,large
+kin_net_disp_m,Clutter,Ducks,-1.185,large
+kin_net_disp_m,Clutter,Geese,-1.473,large
+kin_net_disp_m,Clutter,Gulls,-1.198,large
+kin_net_disp_m,Clutter,Pigeons,-1.089,large
+kin_net_disp_m,Clutter,Songbirds,-0.969,large
+kin_net_disp_m,Clutter,Waders,-1.208,large
+kin_net_disp_m,Cormorants,Ducks,0.58,medium
+kin_net_disp_m,Cormorants,Pigeons,1.562,large
+kin_net_disp_m,Cormorants,Songbirds,1.857,large
+kin_net_disp_m,Cormorants,Waders,0.571,medium
+kin_net_disp_m,Ducks,Geese,-0.54,medium
+kin_net_disp_m,Ducks,Pigeons,0.628,medium
+kin_net_disp_m,Ducks,Songbirds,0.694,medium
+kin_net_disp_m,Geese,Gulls,0.516,medium
+kin_net_disp_m,Geese,Pigeons,1.162,large
+kin_net_disp_m,Geese,Songbirds,1.554,large
+kin_net_disp_m,Geese,Waders,0.541,medium
+kin_net_disp_m,Gulls,Pigeons,0.762,medium
+kin_net_disp_m,Gulls,Songbirds,0.759,medium
+kin_net_disp_m,Pigeons,Waders,-0.69,medium
+kin_net_disp_m,Songbirds,Waders,-0.771,medium
+kin_turn_rate_mean,Birds of Prey,Clutter,-0.891,large
+kin_turn_rate_mean,Birds of Prey,Cormorants,1.094,large
+kin_turn_rate_mean,Birds of Prey,Ducks,1.102,large
+kin_turn_rate_mean,Birds of Prey,Geese,0.85,large
+kin_turn_rate_mean,Birds of Prey,Gulls,1.388,large
+kin_turn_rate_mean,Birds of Prey,Pigeons,0.897,large
+kin_turn_rate_mean,Birds of Prey,Songbirds,0.664,medium
+kin_turn_rate_mean,Birds of Prey,Waders,0.652,medium
+kin_turn_rate_mean,Clutter,Cormorants,2.307,large
+kin_turn_rate_mean,Clutter,Ducks,2.365,large
+kin_turn_rate_mean,Clutter,Geese,2.067,large
+kin_turn_rate_mean,Clutter,Gulls,2.906,large
+kin_turn_rate_mean,Clutter,Pigeons,2.218,large
+kin_turn_rate_mean,Clutter,Songbirds,1.941,large
+kin_turn_rate_mean,Clutter,Waders,1.847,large
+kin_turn_rate_mean,Cormorants,Geese,-0.515,medium
+kin_turn_rate_mean,Cormorants,Pigeons,-0.576,medium
+kin_turn_rate_mean,Cormorants,Songbirds,-0.764,medium
+kin_turn_rate_mean,Cormorants,Waders,-0.764,medium
+kin_turn_rate_mean,Ducks,Pigeons,-0.507,medium
+kin_turn_rate_mean,Ducks,Songbirds,-0.722,medium
+kin_turn_rate_mean,Ducks,Waders,-0.719,medium
+kin_turn_rate_mean,Gulls,Songbirds,-0.605,medium
+kin_turn_rate_mean,Gulls,Waders,-0.527,medium
+rcs_lin_kurtosis,Birds of Prey,Clutter,0.616,medium
+rcs_lin_kurtosis,Birds of Prey,Songbirds,0.567,medium
+rcs_lin_kurtosis,Clutter,Cormorants,-1.37,large
+rcs_lin_kurtosis,Clutter,Ducks,-0.771,medium
+rcs_lin_kurtosis,Clutter,Geese,-0.878,large
+rcs_lin_kurtosis,Clutter,Gulls,-0.638,medium
+rcs_lin_kurtosis,Clutter,Waders,-0.585,medium
+rcs_lin_kurtosis,Cormorants,Pigeons,0.94,large
+rcs_lin_kurtosis,Cormorants,Songbirds,1.012,large
+rcs_lin_kurtosis,Geese,Pigeons,0.605,medium
+rcs_lin_kurtosis,Geese,Songbirds,0.665,medium
+kin_mean_lat,Birds of Prey,Clutter,1.044,large
+kin_mean_lat,Birds of Prey,Cormorants,-0.557,medium
+kin_mean_lat,Birds of Prey,Pigeons,1.3,large
+kin_mean_lat,Clutter,Cormorants,-1.361,large
+kin_mean_lat,Clutter,Ducks,-0.807,large
+kin_mean_lat,Clutter,Geese,-1.133,large
+kin_mean_lat,Clutter,Gulls,-1.032,large
+kin_mean_lat,Clutter,Songbirds,-0.901,large
+kin_mean_lat,Clutter,Waders,-0.885,large
+kin_mean_lat,Cormorants,Ducks,0.592,medium
+kin_mean_lat,Cormorants,Pigeons,1.609,large
+kin_mean_lat,Ducks,Geese,-0.542,medium
+kin_mean_lat,Ducks,Pigeons,1.061,large
+kin_mean_lat,Geese,Pigeons,1.387,large
+kin_mean_lat,Gulls,Pigeons,1.28,large
+kin_mean_lat,Pigeons,Songbirds,-1.167,large
+kin_mean_lat,Pigeons,Waders,-1.123,large
+rcs_autocorr_lag2,Birds of Prey,Cormorants,-0.624,medium
+rcs_autocorr_lag2,Birds of Prey,Ducks,-0.517,medium
+rcs_autocorr_lag2,Birds of Prey,Geese,-0.956,large
+rcs_autocorr_lag2,Clutter,Cormorants,-0.597,medium
+rcs_autocorr_lag2,Clutter,Ducks,-0.508,medium
+rcs_autocorr_lag2,Clutter,Geese,-0.918,large
+rcs_autocorr_lag2,Geese,Gulls,0.655,medium
+rcs_autocorr_lag2,Geese,Pigeons,0.736,medium
+rcs_autocorr_lag2,Geese,Songbirds,0.753,medium
+eco_wing_loading_proxy,Birds of Prey,Clutter,-1.407,large
+eco_wing_loading_proxy,Birds of Prey,Cormorants,-2.038,large
+eco_wing_loading_proxy,Birds of Prey,Ducks,-2.749,large
+eco_wing_loading_proxy,Birds of Prey,Geese,-2.327,large
+eco_wing_loading_proxy,Birds of Prey,Gulls,-1.942,large
+eco_wing_loading_proxy,Birds of Prey,Pigeons,-2.671,large
+eco_wing_loading_proxy,Birds of Prey,Songbirds,-1.718,large
+eco_wing_loading_proxy,Birds of Prey,Waders,-2.015,large
+eco_wing_loading_proxy,Clutter,Cormorants,-0.99,large
+eco_wing_loading_proxy,Clutter,Ducks,-1.883,large
+eco_wing_loading_proxy,Clutter,Geese,-1.168,large
+eco_wing_loading_proxy,Clutter,Pigeons,-1.535,large
+eco_wing_loading_proxy,Clutter,Waders,-0.771,medium
+eco_wing_loading_proxy,Cormorants,Ducks,-0.87,large
+eco_wing_loading_proxy,Cormorants,Gulls,1.159,large
+eco_wing_loading_proxy,Cormorants,Pigeons,-0.552,medium
+eco_wing_loading_proxy,Ducks,Geese,0.976,large
+eco_wing_loading_proxy,Ducks,Gulls,2.093,large
+eco_wing_loading_proxy,Ducks,Songbirds,1.113,large
+eco_wing_loading_proxy,Ducks,Waders,0.893,large
+eco_wing_loading_proxy,Geese,Gulls,1.212,large
+eco_wing_loading_proxy,Geese,Pigeons,-0.576,medium
+eco_wing_loading_proxy,Gulls,Pigeons,-1.776,large
+eco_wing_loading_proxy,Gulls,Waders,-0.972,large
+eco_wing_loading_proxy,Pigeons,Songbirds,0.913,large
+eco_wing_loading_proxy,Pigeons,Waders,0.647,medium
+kin_alt_spectral_entropy,Birds of Prey,Clutter,1.462,large
+kin_alt_spectral_entropy,Birds of Prey,Pigeons,1.106,large
+kin_alt_spectral_entropy,Birds of Prey,Songbirds,0.635,medium
+kin_alt_spectral_entropy,Clutter,Cormorants,-1.952,large
+kin_alt_spectral_entropy,Clutter,Ducks,-1.079,large
+kin_alt_spectral_entropy,Clutter,Geese,-1.353,large
+kin_alt_spectral_entropy,Clutter,Gulls,-1.457,large
+kin_alt_spectral_entropy,Clutter,Songbirds,-0.902,large
+kin_alt_spectral_entropy,Clutter,Waders,-1.223,large
+kin_alt_spectral_entropy,Cormorants,Ducks,0.852,large
+kin_alt_spectral_entropy,Cormorants,Pigeons,1.661,large
+kin_alt_spectral_entropy,Cormorants,Songbirds,1.178,large
+kin_alt_spectral_entropy,Cormorants,Waders,0.678,medium
+kin_alt_spectral_entropy,Ducks,Gulls,-0.553,medium
+kin_alt_spectral_entropy,Ducks,Pigeons,0.692,medium
+kin_alt_spectral_entropy,Geese,Pigeons,1.057,large
+kin_alt_spectral_entropy,Geese,Songbirds,0.67,medium
+kin_alt_spectral_entropy,Gulls,Pigeons,1.115,large
+kin_alt_spectral_entropy,Gulls,Songbirds,0.741,medium
+kin_alt_spectral_entropy,Pigeons,Waders,-0.858,large
+kin_step_mean_m_resid,Birds of Prey,Clutter,-0.972,large
+kin_step_mean_m_resid,Birds of Prey,Cormorants,-2.407,large
+kin_step_mean_m_resid,Birds of Prey,Ducks,-3.433,large
+kin_step_mean_m_resid,Birds of Prey,Geese,-2.723,large
+kin_step_mean_m_resid,Birds of Prey,Gulls,-1.521,large
+kin_step_mean_m_resid,Birds of Prey,Pigeons,-2.793,large
+kin_step_mean_m_resid,Birds of Prey,Songbirds,-1.677,large
+kin_step_mean_m_resid,Birds of Prey,Waders,-2.136,large
+kin_step_mean_m_resid,Clutter,Ducks,-0.846,large
+kin_step_mean_m_resid,Clutter,Geese,-0.589,medium
+kin_step_mean_m_resid,Clutter,Pigeons,-0.696,medium
+kin_step_mean_m_resid,Cormorants,Ducks,-1.135,large
+kin_step_mean_m_resid,Cormorants,Geese,-0.502,medium
+kin_step_mean_m_resid,Cormorants,Gulls,0.926,large
+kin_step_mean_m_resid,Cormorants,Pigeons,-0.604,medium
+kin_step_mean_m_resid,Ducks,Geese,0.524,medium
+kin_step_mean_m_resid,Ducks,Gulls,2.067,large
+kin_step_mean_m_resid,Ducks,Songbirds,1.069,large
+kin_step_mean_m_resid,Ducks,Waders,0.602,medium
+kin_step_mean_m_resid,Geese,Gulls,1.466,large
+kin_step_mean_m_resid,Geese,Songbirds,0.621,medium
+kin_step_mean_m_resid,Gulls,Pigeons,-1.585,large
+kin_step_mean_m_resid,Gulls,Songbirds,-0.599,medium
+kin_step_mean_m_resid,Gulls,Waders,-1.197,large
+kin_step_mean_m_resid,Pigeons,Songbirds,0.721,medium
+rcs_db_zscore_range,Birds of Prey,Clutter,1.027,large
+rcs_db_zscore_range,Birds of Prey,Pigeons,0.802,large
+rcs_db_zscore_range,Birds of Prey,Songbirds,0.69,medium
+rcs_db_zscore_range,Clutter,Cormorants,-1.276,large
+rcs_db_zscore_range,Clutter,Ducks,-0.748,medium
+rcs_db_zscore_range,Clutter,Geese,-1.245,large
+rcs_db_zscore_range,Clutter,Gulls,-1.11,large
+rcs_db_zscore_range,Clutter,Waders,-0.794,medium
+rcs_db_zscore_range,Cormorants,Pigeons,1.047,large
+rcs_db_zscore_range,Cormorants,Songbirds,0.889,large
+rcs_db_zscore_range,Ducks,Geese,-0.548,medium
+rcs_db_zscore_range,Geese,Pigeons,1.052,large
+rcs_db_zscore_range,Geese,Songbirds,0.983,large
+rcs_db_zscore_range,Geese,Waders,0.516,medium
+rcs_db_zscore_range,Gulls,Pigeons,0.876,large
+rcs_db_zscore_range,Gulls,Songbirds,0.767,medium
+rcs_db_zscore_range,Pigeons,Waders,-0.542,medium
+rcs_spectral_peak_ratio,Birds of Prey,Clutter,-1.682,large
+rcs_spectral_peak_ratio,Birds of Prey,Ducks,-0.604,medium
+rcs_spectral_peak_ratio,Birds of Prey,Pigeons,-1.158,large
+rcs_spectral_peak_ratio,Birds of Prey,Songbirds,-0.802,large
+rcs_spectral_peak_ratio,Clutter,Cormorants,1.417,large
+rcs_spectral_peak_ratio,Clutter,Ducks,1.157,large
+rcs_spectral_peak_ratio,Clutter,Geese,1.573,large
+rcs_spectral_peak_ratio,Clutter,Gulls,1.995,large
+rcs_spectral_peak_ratio,Clutter,Pigeons,0.592,medium
+rcs_spectral_peak_ratio,Clutter,Songbirds,0.898,large
+rcs_spectral_peak_ratio,Clutter,Waders,1.306,large
+rcs_spectral_peak_ratio,Cormorants,Pigeons,-0.937,large
+rcs_spectral_peak_ratio,Cormorants,Songbirds,-0.599,medium
+rcs_spectral_peak_ratio,Ducks,Gulls,0.639,medium
+rcs_spectral_peak_ratio,Ducks,Pigeons,-0.601,medium
+rcs_spectral_peak_ratio,Geese,Pigeons,-1.04,large
+rcs_spectral_peak_ratio,Geese,Songbirds,-0.672,medium
+rcs_spectral_peak_ratio,Gulls,Pigeons,-1.29,large
+rcs_spectral_peak_ratio,Gulls,Songbirds,-0.889,large
+rcs_spectral_peak_ratio,Pigeons,Waders,0.738,medium
+kin_min_z_resid,Birds of Prey,Songbirds,0.557,medium
+kin_min_z_resid,Clutter,Cormorants,0.507,medium
+kin_min_z_resid,Clutter,Ducks,0.917,large
+kin_min_z_resid,Clutter,Gulls,0.718,medium
+kin_min_z_resid,Clutter,Pigeons,0.79,medium
+kin_min_z_resid,Clutter,Songbirds,1.288,large
+kin_min_z_resid,Cormorants,Songbirds,0.514,medium
+kin_min_z_resid,Ducks,Geese,-0.714,medium
+kin_min_z_resid,Ducks,Waders,-0.583,medium
+kin_min_z_resid,Geese,Gulls,0.729,medium
+kin_min_z_resid,Geese,Pigeons,0.634,medium
+kin_min_z_resid,Geese,Songbirds,1.124,large
+kin_min_z_resid,Gulls,Waders,-0.862,large
+kin_min_z_resid,Pigeons,Waders,-0.541,medium
+kin_min_z_resid,Songbirds,Waders,-0.958,large
+kin_climb_mean,Cormorants,Pigeons,-0.585,medium
+kin_alt_max,Birds of Prey,Ducks,0.569,medium
+kin_alt_max,Birds of Prey,Songbirds,0.76,medium
+kin_alt_max,Clutter,Cormorants,0.811,large
+kin_alt_max,Clutter,Ducks,1.191,large
+kin_alt_max,Clutter,Gulls,0.958,large
+kin_alt_max,Clutter,Pigeons,1.183,large
+kin_alt_max,Clutter,Songbirds,1.628,large
+kin_alt_max,Cormorants,Geese,-0.703,medium
+kin_alt_max,Ducks,Geese,-1.056,large
+kin_alt_max,Ducks,Gulls,-0.713,medium
+kin_alt_max,Ducks,Waders,-0.707,medium
+kin_alt_max,Geese,Gulls,0.849,large
+kin_alt_max,Geese,Pigeons,1.036,large
+kin_alt_max,Geese,Songbirds,1.484,large
+kin_alt_max,Gulls,Songbirds,0.69,medium
+kin_alt_max,Gulls,Waders,-0.785,medium
+kin_alt_max,Pigeons,Waders,-0.675,medium
+kin_alt_max,Songbirds,Waders,-1.112,large
+kin_hull_area_normed,Birds of Prey,Ducks,-0.616,medium
+kin_hull_area_normed,Birds of Prey,Pigeons,-0.567,medium
+kin_hull_area_normed,Birds of Prey,Songbirds,-0.525,medium
+kin_hull_area_normed,Clutter,Cormorants,-0.849,large
+kin_hull_area_normed,Clutter,Ducks,-0.997,large
+kin_hull_area_normed,Clutter,Geese,-0.683,medium
+kin_hull_area_normed,Clutter,Gulls,-0.647,medium
+kin_hull_area_normed,Clutter,Pigeons,-1.006,large
+kin_hull_area_normed,Clutter,Songbirds,-0.922,large
+kin_hull_area_normed,Clutter,Waders,-0.804,large
+kin_hull_area_normed,Ducks,Gulls,0.586,medium
+rcs_hist_entropy,Birds of Prey,Clutter,1.693,large
+rcs_hist_entropy,Birds of Prey,Pigeons,1.004,large
+rcs_hist_entropy,Birds of Prey,Songbirds,0.649,medium
+rcs_hist_entropy,Clutter,Cormorants,-1.71,large
+rcs_hist_entropy,Clutter,Ducks,-1.274,large
+rcs_hist_entropy,Clutter,Geese,-1.74,large
+rcs_hist_entropy,Clutter,Gulls,-2.076,large
+rcs_hist_entropy,Clutter,Pigeons,-0.647,medium
+rcs_hist_entropy,Clutter,Songbirds,-1.022,large
+rcs_hist_entropy,Clutter,Waders,-1.401,large
+rcs_hist_entropy,Cormorants,Pigeons,1.023,large
+rcs_hist_entropy,Cormorants,Songbirds,0.678,medium
+rcs_hist_entropy,Ducks,Gulls,-0.564,medium
+rcs_hist_entropy,Ducks,Pigeons,0.602,medium
+rcs_hist_entropy,Geese,Pigeons,1.035,large
+rcs_hist_entropy,Geese,Songbirds,0.673,medium
+rcs_hist_entropy,Gulls,Pigeons,1.276,large
+rcs_hist_entropy,Gulls,Songbirds,0.828,large
+rcs_hist_entropy,Pigeons,Waders,-0.743,medium
+rcs_db_iqr,Birds of Prey,Cormorants,-0.74,medium
+rcs_db_iqr,Birds of Prey,Ducks,-0.752,medium
+rcs_db_iqr,Birds of Prey,Geese,-0.577,medium
+rcs_db_iqr,Clutter,Gulls,0.579,medium
+rcs_db_iqr,Cormorants,Gulls,0.59,medium
+rcs_db_iqr,Ducks,Gulls,0.648,medium
+kin_step_cv,Birds of Prey,Cormorants,0.851,large
+kin_step_cv,Birds of Prey,Ducks,0.656,medium
+kin_step_cv,Birds of Prey,Geese,0.938,large
+kin_step_cv,Birds of Prey,Gulls,0.777,medium
+kin_step_cv,Birds of Prey,Pigeons,0.823,large
+kin_step_cv,Birds of Prey,Waders,0.534,medium
+kin_step_cv,Clutter,Cormorants,1.511,large
+kin_step_cv,Clutter,Ducks,1.263,large
+kin_step_cv,Clutter,Geese,1.655,large
+kin_step_cv,Clutter,Gulls,1.566,large
+kin_step_cv,Clutter,Pigeons,1.442,large
+kin_step_cv,Clutter,Songbirds,1.091,large
+kin_step_cv,Clutter,Waders,1.237,large
+kin_step_cv,Cormorants,Gulls,-0.512,medium
+kin_step_cv,Cormorants,Songbirds,-0.513,medium
+kin_step_cv,Cormorants,Waders,-0.762,medium
+kin_step_cv,Geese,Gulls,-0.535,medium
+kin_step_cv,Geese,Songbirds,-0.54,medium
+kin_step_cv,Geese,Waders,-0.761,medium
+kin_speed_3d_std,Clutter,Gulls,0.681,medium
+kin_speed_3d_std,Ducks,Gulls,0.539,medium
+kin_gs_zscore_std,Birds of Prey,Pigeons,0.576,medium
+kin_gs_zscore_std,Birds of Prey,Songbirds,0.597,medium
+kin_gs_zscore_std,Clutter,Cormorants,0.519,medium
+kin_gs_zscore_std,Clutter,Ducks,0.511,medium
+kin_gs_zscore_std,Clutter,Pigeons,0.994,large
+kin_gs_zscore_std,Clutter,Songbirds,0.92,large
+kin_gs_std_resid,Clutter,Gulls,0.691,medium
+kin_gs_std_resid,Ducks,Gulls,0.561,medium
+kin_gs_iqr_resid,Clutter,Gulls,0.713,medium
+rcs_db_p5_p95_range,Birds of Prey,Clutter,-0.575,medium
+rcs_db_p5_p95_range,Birds of Prey,Cormorants,-0.918,large
+rcs_db_p5_p95_range,Birds of Prey,Ducks,-0.889,large
+rcs_db_p5_p95_range,Birds of Prey,Geese,-0.743,medium
+rcs_db_p5_p95_range,Cormorants,Gulls,0.611,medium
+rcs_db_p5_p95_range,Cormorants,Songbirds,0.566,medium
+rcs_db_p5_p95_range,Ducks,Gulls,0.624,medium
+rcs_db_p5_p95_range,Ducks,Songbirds,0.577,medium
+rcs_peak_autocorr_val,Birds of Prey,Ducks,-0.753,medium
+rcs_peak_autocorr_val,Birds of Prey,Geese,-0.879,large
+rcs_peak_autocorr_val,Birds of Prey,Waders,-0.526,medium
+rcs_peak_autocorr_val,Clutter,Geese,-0.604,medium
+rcs_peak_autocorr_val,Cormorants,Pigeons,0.502,medium
+rcs_peak_autocorr_val,Ducks,Gulls,0.537,medium
+rcs_peak_autocorr_val,Ducks,Pigeons,0.781,medium
+rcs_peak_autocorr_val,Geese,Gulls,0.672,medium
+rcs_peak_autocorr_val,Geese,Pigeons,0.923,large
+rcs_peak_autocorr_val,Geese,Songbirds,0.533,medium
+rcs_peak_autocorr_val,Pigeons,Waders,-0.554,medium
+kin_turn_rate_entropy,Birds of Prey,Clutter,0.764,medium
+kin_turn_rate_entropy,Clutter,Cormorants,-0.72,medium
+kin_turn_rate_entropy,Clutter,Geese,-0.765,medium
+kin_turn_rate_entropy,Clutter,Waders,-0.66,medium
+kin_gs_iqr,Birds of Prey,Geese,-0.792,medium
+kin_gs_iqr,Clutter,Gulls,0.757,medium
+kin_gs_iqr,Cormorants,Geese,-0.786,medium
+kin_gs_iqr,Geese,Pigeons,0.515,medium
+rcs_streak_above_max,Birds of Prey,Clutter,0.889,large
+rcs_streak_above_max,Birds of Prey,Cormorants,-0.728,medium
+rcs_streak_above_max,Birds of Prey,Geese,-0.797,medium
+rcs_streak_above_max,Birds of Prey,Pigeons,0.613,medium
+rcs_streak_above_max,Clutter,Cormorants,-1.415,large
+rcs_streak_above_max,Clutter,Ducks,-0.787,medium
+rcs_streak_above_max,Clutter,Geese,-1.398,large
+rcs_streak_above_max,Clutter,Gulls,-0.814,large
+rcs_streak_above_max,Clutter,Waders,-0.825,large
+rcs_streak_above_max,Cormorants,Pigeons,1.264,large
+rcs_streak_above_max,Cormorants,Songbirds,0.983,large
+rcs_streak_above_max,Ducks,Pigeons,0.633,medium
+rcs_streak_above_max,Geese,Gulls,0.6,medium
+rcs_streak_above_max,Geese,Pigeons,1.274,large
+rcs_streak_above_max,Geese,Songbirds,1.093,large
+rcs_streak_above_max,Gulls,Pigeons,0.631,medium
+rcs_streak_above_max,Pigeons,Waders,-0.676,medium
+rcs_streak_above_max,Songbirds,Waders,-0.516,medium
+kin_frac_turns_gt30,Birds of Prey,Clutter,-0.874,large
+kin_frac_turns_gt30,Birds of Prey,Cormorants,1.095,large
+kin_frac_turns_gt30,Birds of Prey,Ducks,1.197,large
+kin_frac_turns_gt30,Birds of Prey,Geese,0.852,large
+kin_frac_turns_gt30,Birds of Prey,Gulls,1.219,large
+kin_frac_turns_gt30,Birds of Prey,Pigeons,0.823,large
+kin_frac_turns_gt30,Birds of Prey,Songbirds,0.501,medium
+kin_frac_turns_gt30,Birds of Prey,Waders,0.593,medium
+kin_frac_turns_gt30,Clutter,Cormorants,2.504,large
+kin_frac_turns_gt30,Clutter,Ducks,2.685,large
+kin_frac_turns_gt30,Clutter,Geese,2.12,large
+kin_frac_turns_gt30,Clutter,Gulls,2.363,large
+kin_frac_turns_gt30,Clutter,Pigeons,2.079,large
+kin_frac_turns_gt30,Clutter,Songbirds,1.502,large
+kin_frac_turns_gt30,Clutter,Waders,1.706,large
+kin_frac_turns_gt30,Cormorants,Songbirds,-0.704,medium
+kin_frac_turns_gt30,Cormorants,Waders,-0.633,medium
+kin_frac_turns_gt30,Ducks,Pigeons,-0.54,medium
+kin_frac_turns_gt30,Ducks,Songbirds,-0.769,medium
+kin_frac_turns_gt30,Ducks,Waders,-0.72,medium
+kin_frac_turns_gt30,Gulls,Songbirds,-0.63,medium
+kin_frac_turns_gt30,Gulls,Waders,-0.511,medium
+wx_tailwind_fraction,Clutter,Pigeons,0.657,medium
+wx_tailwind_fraction,Cormorants,Pigeons,0.921,large
+wx_tailwind_fraction,Cormorants,Songbirds,0.59,medium
+wx_tailwind_fraction,Gulls,Pigeons,0.71,medium
+wx_tailwind_fraction,Gulls,Songbirds,0.568,medium
+wx_tailwind_fraction,Pigeons,Waders,-0.669,medium
+kin_climb_streak_asc_max,Birds of Prey,Songbirds,0.656,medium
+kin_climb_streak_asc_max,Clutter,Cormorants,-0.642,medium
+kin_climb_streak_asc_max,Clutter,Ducks,-0.669,medium
+kin_climb_streak_asc_max,Clutter,Geese,-0.802,large
+kin_climb_streak_asc_max,Clutter,Waders,-0.539,medium
+kin_climb_streak_asc_max,Cormorants,Songbirds,0.737,medium
+kin_climb_streak_asc_max,Ducks,Songbirds,0.768,medium
+kin_climb_streak_asc_max,Geese,Pigeons,0.588,medium
+kin_climb_streak_asc_max,Geese,Songbirds,0.976,large
+kin_climb_streak_asc_max,Gulls,Songbirds,0.51,medium
+kin_climb_streak_asc_max,Songbirds,Waders,-0.733,medium
+kin_alt_rel_position,Birds of Prey,Pigeons,-0.509,medium
+kin_alt_rel_position,Clutter,Geese,-0.813,large
+kin_alt_rel_position,Clutter,Gulls,-0.654,medium
+kin_alt_rel_position,Clutter,Pigeons,-0.843,large
+kin_alt_rel_position,Clutter,Songbirds,-0.517,medium
+kin_alt_rel_position,Ducks,Geese,-0.522,medium
+kin_alt_rel_position,Ducks,Pigeons,-0.554,medium
+rcs_autocorr_lag1,Birds of Prey,Cormorants,-1.013,large
+rcs_autocorr_lag1,Birds of Prey,Ducks,-0.546,medium
+rcs_autocorr_lag1,Birds of Prey,Geese,-0.827,large
+rcs_autocorr_lag1,Birds of Prey,Waders,-0.644,medium
+rcs_autocorr_lag1,Clutter,Cormorants,-0.719,medium
+rcs_autocorr_lag1,Clutter,Geese,-0.649,medium
+rcs_autocorr_lag1,Clutter,Waders,-0.505,medium
+rcs_autocorr_lag1,Cormorants,Gulls,0.601,medium
+rcs_autocorr_lag1,Cormorants,Pigeons,0.646,medium
+rcs_autocorr_lag1,Cormorants,Songbirds,0.56,medium
+rcs_autocorr_lag1,Geese,Gulls,0.536,medium
+rcs_autocorr_lag1,Geese,Pigeons,0.576,medium
+rcs_autocorr_lag1,Geese,Songbirds,0.505,medium
+rcs_db_p25_resid,Birds of Prey,Clutter,-2.87,large
+rcs_db_p25_resid,Birds of Prey,Cormorants,-1.319,large
+rcs_db_p25_resid,Birds of Prey,Ducks,-1.368,large
+rcs_db_p25_resid,Birds of Prey,Geese,-2.461,large
+rcs_db_p25_resid,Birds of Prey,Gulls,-0.521,medium
+rcs_db_p25_resid,Birds of Prey,Pigeons,-0.964,large
+rcs_db_p25_resid,Birds of Prey,Waders,-1.049,large
+rcs_db_p25_resid,Clutter,Cormorants,1.687,large
+rcs_db_p25_resid,Clutter,Ducks,1.756,large
+rcs_db_p25_resid,Clutter,Geese,0.795,medium
+rcs_db_p25_resid,Clutter,Gulls,3.983,large
+rcs_db_p25_resid,Clutter,Pigeons,1.844,large
+rcs_db_p25_resid,Clutter,Songbirds,2.821,large
+rcs_db_p25_resid,Clutter,Waders,1.601,large
+rcs_db_p25_resid,Cormorants,Geese,-1.174,large
+rcs_db_p25_resid,Cormorants,Gulls,0.824,large
+rcs_db_p25_resid,Cormorants,Songbirds,0.754,medium
+rcs_db_p25_resid,Ducks,Geese,-1.195,large
+rcs_db_p25_resid,Ducks,Gulls,0.871,large
+rcs_db_p25_resid,Ducks,Songbirds,0.793,medium
+rcs_db_p25_resid,Geese,Gulls,2.631,large
+rcs_db_p25_resid,Geese,Pigeons,1.18,large
+rcs_db_p25_resid,Geese,Songbirds,1.968,large
+rcs_db_p25_resid,Geese,Waders,0.933,large
+rcs_db_p25_resid,Gulls,Pigeons,-0.727,medium
+rcs_db_p25_resid,Gulls,Waders,-0.966,large
+rcs_db_p25_resid,Pigeons,Songbirds,0.697,medium
+rcs_db_p25_resid,Songbirds,Waders,-0.849,large
+kin_climb_abs_mean,Clutter,Gulls,0.826,large
+kin_climb_abs_mean,Clutter,Songbirds,0.526,medium
+eco_flap_cruise_ratio,Birds of Prey,Clutter,0.671,medium
+eco_flap_cruise_ratio,Birds of Prey,Pigeons,0.634,medium
+eco_flap_cruise_ratio,Birds of Prey,Songbirds,0.735,medium
+eco_flap_cruise_ratio,Birds of Prey,Waders,0.576,medium
+eco_flap_cruise_ratio,Clutter,Ducks,-0.623,medium
+eco_flap_cruise_ratio,Ducks,Pigeons,0.583,medium
+eco_flap_cruise_ratio,Ducks,Songbirds,0.672,medium
+eco_flap_cruise_ratio,Ducks,Waders,0.519,medium
+kin_climb_streak_asc_mean,Clutter,Gulls,0.577,medium
+kin_climb_streak_asc_mean,Geese,Gulls,0.512,medium
+kin_climb_streak_asc_mean,Gulls,Pigeons,-0.715,medium
+kin_climb_streak_asc_mean,Gulls,Waders,-0.516,medium
+kin_climb_streak_asc_mean,Pigeons,Songbirds,0.563,medium
+rcs_dominant_freq,Birds of Prey,Cormorants,0.636,medium
+rcs_dominant_freq,Clutter,Cormorants,1.085,large
+rcs_dominant_freq,Clutter,Ducks,0.588,medium
+rcs_dominant_freq,Clutter,Geese,0.885,large
+rcs_dominant_freq,Clutter,Gulls,0.697,medium
+rcs_dominant_freq,Clutter,Waders,0.662,medium
+rcs_dominant_freq,Cormorants,Pigeons,-0.861,large
+rcs_dominant_freq,Cormorants,Songbirds,-0.664,medium
+rcs_dominant_freq,Geese,Pigeons,-0.672,medium
+rcs_dominant_freq,Geese,Songbirds,-0.513,medium
+kin_gs_mean_resid,Clutter,Gulls,0.72,medium
+kin_gs_mean_resid,Ducks,Gulls,0.724,medium
+kin_gs_mean_resid,Geese,Songbirds,0.556,medium
+kin_frac_above_200m,Birds of Prey,Songbirds,0.565,medium
+kin_frac_above_200m,Clutter,Gulls,0.555,medium
+kin_frac_above_200m,Clutter,Songbirds,0.694,medium
+kin_frac_above_200m,Cormorants,Geese,-0.57,medium
+kin_frac_above_200m,Ducks,Geese,-0.599,medium
+kin_frac_above_200m,Ducks,Waders,-0.505,medium
+kin_frac_above_200m,Geese,Gulls,1.302,large
+kin_frac_above_200m,Geese,Pigeons,0.738,medium
+kin_frac_above_200m,Geese,Songbirds,1.19,large
+kin_frac_above_200m,Gulls,Waders,-1.097,large
+kin_frac_above_200m,Pigeons,Waders,-0.602,medium
+kin_frac_above_200m,Songbirds,Waders,-0.926,large
+kin_total_dist_m,Birds of Prey,Clutter,0.817,large
+kin_total_dist_m,Birds of Prey,Cormorants,-0.845,large
+kin_total_dist_m,Birds of Prey,Geese,-0.794,medium
+kin_total_dist_m,Clutter,Cormorants,-1.975,large
+kin_total_dist_m,Clutter,Ducks,-1.19,large
+kin_total_dist_m,Clutter,Geese,-1.39,large
+kin_total_dist_m,Clutter,Gulls,-1.099,large
+kin_total_dist_m,Clutter,Pigeons,-0.737,medium
+kin_total_dist_m,Clutter,Songbirds,-0.73,medium
+kin_total_dist_m,Clutter,Waders,-1.155,large
+kin_total_dist_m,Cormorants,Pigeons,1.549,large
+kin_total_dist_m,Cormorants,Songbirds,1.749,large
+kin_total_dist_m,Ducks,Pigeons,0.795,medium
+kin_total_dist_m,Ducks,Songbirds,0.842,large
+kin_total_dist_m,Geese,Gulls,0.552,medium
+kin_total_dist_m,Geese,Pigeons,1.195,large
+kin_total_dist_m,Geese,Songbirds,1.551,large
+kin_total_dist_m,Gulls,Pigeons,0.792,medium
+kin_total_dist_m,Gulls,Songbirds,0.757,medium
+kin_total_dist_m,Pigeons,Waders,-0.817,large
+kin_total_dist_m,Songbirds,Waders,-0.891,large
+kin_frac_descending,Gulls,Pigeons,0.675,medium
+kin_frac_descending,Pigeons,Songbirds,-0.611,medium
+rcs_db_p75_resid,Birds of Prey,Clutter,-3.06,large
+rcs_db_p75_resid,Birds of Prey,Cormorants,-1.567,large
+rcs_db_p75_resid,Birds of Prey,Ducks,-1.658,large
+rcs_db_p75_resid,Birds of Prey,Geese,-2.503,large
+rcs_db_p75_resid,Birds of Prey,Gulls,-0.522,medium
+rcs_db_p75_resid,Birds of Prey,Pigeons,-0.898,large
+rcs_db_p75_resid,Birds of Prey,Waders,-1.142,large
+rcs_db_p75_resid,Clutter,Cormorants,1.701,large
+rcs_db_p75_resid,Clutter,Ducks,1.736,large
+rcs_db_p75_resid,Clutter,Geese,0.849,large
+rcs_db_p75_resid,Clutter,Gulls,3.873,large
+rcs_db_p75_resid,Clutter,Pigeons,1.781,large
+rcs_db_p75_resid,Clutter,Songbirds,2.598,large
+rcs_db_p75_resid,Clutter,Waders,1.659,large
+rcs_db_p75_resid,Cormorants,Geese,-1.064,large
+rcs_db_p75_resid,Cormorants,Gulls,1.017,large
+rcs_db_p75_resid,Cormorants,Songbirds,0.78,medium
+rcs_db_p75_resid,Ducks,Geese,-1.044,large
+rcs_db_p75_resid,Ducks,Gulls,1.107,large
+rcs_db_p75_resid,Ducks,Songbirds,0.845,large
+rcs_db_p75_resid,Geese,Gulls,2.513,large
+rcs_db_p75_resid,Geese,Pigeons,1.069,large
+rcs_db_p75_resid,Geese,Songbirds,1.748,large
+rcs_db_p75_resid,Geese,Waders,0.921,large
+rcs_db_p75_resid,Gulls,Pigeons,-0.717,medium
+rcs_db_p75_resid,Gulls,Waders,-1.0,large
+rcs_db_p75_resid,Pigeons,Songbirds,0.601,medium
+rcs_db_p75_resid,Songbirds,Waders,-0.786,medium
+rcs_lin_mean,Birds of Prey,Clutter,-0.926,large
+rcs_lin_mean,Birds of Prey,Cormorants,-0.631,medium
+rcs_lin_mean,Birds of Prey,Ducks,-0.838,large
+rcs_lin_mean,Birds of Prey,Geese,-1.068,large
+rcs_lin_mean,Birds of Prey,Pigeons,-0.526,medium
+rcs_lin_mean,Birds of Prey,Waders,-0.649,medium
+rcs_lin_mean,Clutter,Cormorants,0.695,medium
+rcs_lin_mean,Clutter,Ducks,0.753,medium
+rcs_lin_mean,Clutter,Geese,0.694,medium
+rcs_lin_mean,Clutter,Gulls,2.557,large
+rcs_lin_mean,Clutter,Pigeons,0.828,large
+rcs_lin_mean,Clutter,Songbirds,1.175,large
+rcs_lin_mean,Clutter,Waders,0.903,large
+rcs_lin_mean,Cormorants,Geese,-0.52,medium
+rcs_lin_mean,Ducks,Geese,-0.63,medium
+rcs_lin_mean,Geese,Gulls,1.554,large
+rcs_lin_mean,Geese,Waders,0.712,medium
+rcs_lin_mean,Gulls,Pigeons,-0.815,large
+kin_heading_mean_sin,Birds of Prey,Pigeons,-1.215,large
+kin_heading_mean_sin,Clutter,Gulls,0.569,medium
+kin_heading_mean_sin,Clutter,Pigeons,-1.161,large
+kin_heading_mean_sin,Cormorants,Pigeons,-1.324,large
+kin_heading_mean_sin,Ducks,Pigeons,-1.262,large
+kin_heading_mean_sin,Geese,Pigeons,-1.327,large
+kin_heading_mean_sin,Gulls,Pigeons,-1.769,large
+kin_heading_mean_sin,Pigeons,Songbirds,1.092,large
+kin_heading_mean_sin,Pigeons,Waders,1.303,large
+rcs_db_min,Birds of Prey,Clutter,-2.561,large
+rcs_db_min,Birds of Prey,Cormorants,-0.913,large
+rcs_db_min,Birds of Prey,Ducks,-1.091,large
+rcs_db_min,Birds of Prey,Geese,-1.622,large
+rcs_db_min,Birds of Prey,Pigeons,-1.216,large
+rcs_db_min,Birds of Prey,Songbirds,-0.543,medium
+rcs_db_min,Birds of Prey,Waders,-0.973,large
+rcs_db_min,Clutter,Cormorants,1.705,large
+rcs_db_min,Clutter,Ducks,1.689,large
+rcs_db_min,Clutter,Geese,0.913,large
+rcs_db_min,Clutter,Gulls,3.76,large
+rcs_db_min,Clutter,Pigeons,1.567,large
+rcs_db_min,Clutter,Songbirds,2.628,large
+rcs_db_min,Clutter,Waders,1.521,large
+rcs_db_min,Cormorants,Geese,-0.868,large
+rcs_db_min,Cormorants,Gulls,0.532,medium
+rcs_db_min,Ducks,Geese,-0.788,medium
+rcs_db_min,Ducks,Gulls,0.733,medium
+rcs_db_min,Geese,Gulls,1.971,large
+rcs_db_min,Geese,Pigeons,0.556,medium
+rcs_db_min,Geese,Songbirds,1.314,large
+rcs_db_min,Geese,Waders,0.576,medium
+rcs_db_min,Gulls,Pigeons,-1.109,large
+rcs_db_min,Gulls,Waders,-0.96,large
+rcs_db_min,Pigeons,Songbirds,0.668,medium
+rcs_db_min,Songbirds,Waders,-0.544,medium
+kin_katz_fd,Birds of Prey,Clutter,-0.796,medium
+kin_katz_fd,Birds of Prey,Cormorants,0.861,large
+kin_katz_fd,Birds of Prey,Ducks,0.585,medium
+kin_katz_fd,Birds of Prey,Geese,0.947,large
+kin_katz_fd,Birds of Prey,Gulls,1.241,large
+kin_katz_fd,Birds of Prey,Pigeons,0.863,large
+kin_katz_fd,Birds of Prey,Songbirds,0.61,medium
+kin_katz_fd,Birds of Prey,Waders,0.624,medium
+kin_katz_fd,Clutter,Cormorants,1.136,large
+kin_katz_fd,Clutter,Ducks,1.056,large
+kin_katz_fd,Clutter,Geese,1.306,large
+kin_katz_fd,Clutter,Gulls,2.876,large
+kin_katz_fd,Clutter,Pigeons,1.366,large
+kin_katz_fd,Clutter,Songbirds,1.66,large
+kin_katz_fd,Clutter,Waders,1.231,large
+kin_katz_fd,Cormorants,Ducks,-0.524,medium
+kin_katz_fd,Cormorants,Waders,-0.529,medium
+kin_katz_fd,Ducks,Geese,0.555,medium
+kin_katz_fd,Geese,Waders,-0.536,medium
+kin_airspeed_delta,Clutter,Gulls,-0.616,medium
+kin_airspeed_delta,Cormorants,Pigeons,-0.567,medium
+kin_airspeed_delta,Ducks,Gulls,-0.633,medium
+eco_wing_loading_airspeed,Birds of Prey,Clutter,1.755,large
+eco_wing_loading_airspeed,Birds of Prey,Geese,1.249,large
+eco_wing_loading_airspeed,Birds of Prey,Songbirds,-0.557,medium
+eco_wing_loading_airspeed,Clutter,Cormorants,-1.286,large
+eco_wing_loading_airspeed,Clutter,Ducks,-1.714,large
+eco_wing_loading_airspeed,Clutter,Gulls,-2.126,large
+eco_wing_loading_airspeed,Clutter,Pigeons,-1.587,large
+eco_wing_loading_airspeed,Clutter,Songbirds,-2.015,large
+eco_wing_loading_airspeed,Clutter,Waders,-1.339,large
+eco_wing_loading_airspeed,Cormorants,Geese,0.847,large
+eco_wing_loading_airspeed,Cormorants,Gulls,-0.585,medium
+eco_wing_loading_airspeed,Cormorants,Pigeons,-0.514,medium
+eco_wing_loading_airspeed,Cormorants,Songbirds,-0.757,medium
+eco_wing_loading_airspeed,Ducks,Geese,1.295,large
+eco_wing_loading_airspeed,Geese,Gulls,-1.58,large
+eco_wing_loading_airspeed,Geese,Pigeons,-1.221,large
+eco_wing_loading_airspeed,Geese,Songbirds,-1.574,large
+eco_wing_loading_airspeed,Geese,Waders,-0.942,large
+eco_wing_loading_airspeed,Songbirds,Waders,0.516,medium
+kin_gs_spectral_entropy,Birds of Prey,Clutter,1.305,large
+kin_gs_spectral_entropy,Birds of Prey,Pigeons,0.939,large
+kin_gs_spectral_entropy,Birds of Prey,Songbirds,0.584,medium
+kin_gs_spectral_entropy,Clutter,Cormorants,-2.131,large
+kin_gs_spectral_entropy,Clutter,Ducks,-1.228,large
+kin_gs_spectral_entropy,Clutter,Geese,-1.592,large
+kin_gs_spectral_entropy,Clutter,Gulls,-1.57,large
+kin_gs_spectral_entropy,Clutter,Songbirds,-0.844,large
+kin_gs_spectral_entropy,Clutter,Waders,-1.314,large
+kin_gs_spectral_entropy,Cormorants,Ducks,0.776,medium
+kin_gs_spectral_entropy,Cormorants,Pigeons,1.677,large
+kin_gs_spectral_entropy,Cormorants,Songbirds,1.194,large
+kin_gs_spectral_entropy,Cormorants,Waders,0.502,medium
+kin_gs_spectral_entropy,Ducks,Geese,-0.536,medium
+kin_gs_spectral_entropy,Ducks,Gulls,-0.547,medium
+kin_gs_spectral_entropy,Ducks,Pigeons,0.777,medium
+kin_gs_spectral_entropy,Geese,Pigeons,1.264,large
+kin_gs_spectral_entropy,Geese,Songbirds,0.962,large
+kin_gs_spectral_entropy,Gulls,Pigeons,1.206,large
+kin_gs_spectral_entropy,Gulls,Songbirds,0.865,large
+kin_gs_spectral_entropy,Pigeons,Waders,-0.938,large
+kin_gs_spectral_entropy,Songbirds,Waders,-0.572,medium
+rcs_spectral_centroid,Birds of Prey,Clutter,-0.582,medium
+rcs_spectral_centroid,Birds of Prey,Cormorants,0.83,large
+rcs_spectral_centroid,Clutter,Cormorants,1.176,large
+rcs_spectral_centroid,Clutter,Ducks,0.641,medium
+rcs_spectral_centroid,Clutter,Geese,0.793,medium
+rcs_spectral_centroid,Clutter,Gulls,0.877,large
+rcs_spectral_centroid,Clutter,Waders,0.759,medium
+rcs_spectral_centroid,Cormorants,Ducks,-0.511,medium
+rcs_spectral_centroid,Cormorants,Pigeons,-1.011,large
+rcs_spectral_centroid,Cormorants,Songbirds,-0.778,medium
+rcs_spectral_centroid,Cormorants,Waders,-0.508,medium
+rcs_spectral_centroid,Geese,Pigeons,-0.64,medium
+rcs_spectral_centroid,Gulls,Pigeons,-0.681,medium
+rcs_spectral_centroid,Pigeons,Waders,0.582,medium
+priv_flock_size_pred,Birds of Prey,Clutter,-0.674,medium
+priv_flock_size_pred,Birds of Prey,Cormorants,-1.06,large
+priv_flock_size_pred,Birds of Prey,Ducks,-1.61,large
+priv_flock_size_pred,Birds of Prey,Geese,-1.894,large
+priv_flock_size_pred,Birds of Prey,Pigeons,-1.562,large
+priv_flock_size_pred,Birds of Prey,Songbirds,-0.897,large
+priv_flock_size_pred,Birds of Prey,Waders,-1.255,large
+priv_flock_size_pred,Clutter,Geese,-1.09,large
+priv_flock_size_pred,Clutter,Pigeons,-0.9,large
+priv_flock_size_pred,Clutter,Songbirds,-0.514,medium
+priv_flock_size_pred,Clutter,Waders,-0.737,medium
+priv_flock_size_pred,Cormorants,Geese,-0.936,large
+priv_flock_size_pred,Cormorants,Pigeons,-0.759,medium
+priv_flock_size_pred,Cormorants,Waders,-0.601,medium
+priv_flock_size_pred,Ducks,Geese,-0.79,medium
+priv_flock_size_pred,Ducks,Pigeons,-0.591,medium
+priv_flock_size_pred,Geese,Gulls,1.188,large
+priv_flock_size_pred,Gulls,Pigeons,-0.991,large
+priv_flock_size_pred,Gulls,Songbirds,-0.62,medium
+priv_flock_size_pred,Gulls,Waders,-0.92,large
+rcs_autocorr_lag10,Clutter,Cormorants,-0.746,medium
+rcs_autocorr_lag10,Clutter,Geese,-0.508,medium
+rcs_autocorr_lag10,Clutter,Gulls,-0.536,medium
+rcs_autocorr_lag10,Cormorants,Pigeons,0.851,large
+rcs_autocorr_lag10,Cormorants,Songbirds,0.582,medium
+rcs_autocorr_lag10,Geese,Pigeons,0.607,medium
+rcs_autocorr_lag10,Gulls,Pigeons,0.612,medium
+eco_maneuverability_index,Birds of Prey,Clutter,1.183,large
+eco_maneuverability_index,Birds of Prey,Cormorants,1.312,large
+eco_maneuverability_index,Birds of Prey,Ducks,1.353,large
+eco_maneuverability_index,Birds of Prey,Geese,1.682,large
+eco_maneuverability_index,Birds of Prey,Gulls,1.914,large
+eco_maneuverability_index,Birds of Prey,Pigeons,1.278,large
+eco_maneuverability_index,Birds of Prey,Songbirds,0.797,medium
+eco_maneuverability_index,Birds of Prey,Waders,1.149,large
+eco_maneuverability_index,Clutter,Geese,0.615,medium
+eco_maneuverability_index,Clutter,Songbirds,-0.729,medium
+eco_maneuverability_index,Cormorants,Geese,0.744,medium
+eco_maneuverability_index,Cormorants,Gulls,-0.594,medium
+eco_maneuverability_index,Cormorants,Pigeons,-0.507,medium
+eco_maneuverability_index,Cormorants,Songbirds,-0.967,large
+eco_maneuverability_index,Cormorants,Waders,-0.621,medium
+eco_maneuverability_index,Ducks,Geese,0.711,medium
+eco_maneuverability_index,Ducks,Gulls,-0.551,medium
+eco_maneuverability_index,Ducks,Songbirds,-0.948,large
+eco_maneuverability_index,Ducks,Waders,-0.583,medium
+eco_maneuverability_index,Geese,Gulls,-0.973,large
+eco_maneuverability_index,Geese,Pigeons,-1.013,large
+eco_maneuverability_index,Geese,Songbirds,-1.262,large
+eco_maneuverability_index,Geese,Waders,-1.09,large
+eco_maneuverability_index,Gulls,Songbirds,-0.726,medium
+eco_maneuverability_index,Pigeons,Songbirds,-0.677,medium
+eco_maneuverability_index,Songbirds,Waders,0.544,medium
+kin_mean_lon,Birds of Prey,Clutter,-0.992,large
+kin_mean_lon,Birds of Prey,Pigeons,-1.111,large
+kin_mean_lon,Birds of Prey,Songbirds,-0.518,medium
+kin_mean_lon,Clutter,Cormorants,0.832,large
+kin_mean_lon,Clutter,Ducks,0.935,large
+kin_mean_lon,Clutter,Geese,0.955,large
+kin_mean_lon,Clutter,Gulls,0.956,large
+kin_mean_lon,Clutter,Songbirds,0.502,medium
+kin_mean_lon,Clutter,Waders,0.984,large
+kin_mean_lon,Cormorants,Pigeons,-0.972,large
+kin_mean_lon,Cormorants,Songbirds,-0.569,medium
+kin_mean_lon,Ducks,Pigeons,-1.089,large
+kin_mean_lon,Geese,Pigeons,-1.073,large
+kin_mean_lon,Geese,Songbirds,-0.764,medium
+kin_mean_lon,Gulls,Pigeons,-0.969,large
+kin_mean_lon,Gulls,Songbirds,-0.502,medium
+kin_mean_lon,Pigeons,Songbirds,0.522,medium
+kin_mean_lon,Pigeons,Waders,1.084,large
+kin_mean_lon,Songbirds,Waders,0.77,medium
+kin_gs_range_norm,Birds of Prey,Clutter,-0.64,medium
+kin_gs_range_norm,Birds of Prey,Cormorants,1.04,large
+kin_gs_range_norm,Birds of Prey,Ducks,0.926,large
+kin_gs_range_norm,Birds of Prey,Geese,0.915,large
+kin_gs_range_norm,Birds of Prey,Gulls,0.908,large
+kin_gs_range_norm,Birds of Prey,Pigeons,1.148,large
+kin_gs_range_norm,Birds of Prey,Songbirds,0.83,large
+kin_gs_range_norm,Birds of Prey,Waders,0.834,large
+kin_gs_range_norm,Clutter,Cormorants,1.48,large
+kin_gs_range_norm,Clutter,Ducks,1.433,large
+kin_gs_range_norm,Clutter,Geese,1.488,large
+kin_gs_range_norm,Clutter,Gulls,1.868,large
+kin_gs_range_norm,Clutter,Pigeons,1.755,large
+kin_gs_range_norm,Clutter,Songbirds,1.759,large
+kin_gs_range_norm,Clutter,Waders,1.479,large
+kin_gs_range_norm,Cormorants,Songbirds,-0.63,medium
+kin_gs_range_norm,Cormorants,Waders,-0.502,medium
+kin_gs_range_norm,Pigeons,Songbirds,-0.575,medium
+kin_gs_p95,Birds of Prey,Cormorants,-1.564,large
+kin_gs_p95,Birds of Prey,Geese,-2.229,large
+kin_gs_p95,Birds of Prey,Pigeons,-1.834,large
+kin_gs_p95,Birds of Prey,Songbirds,-1.185,large
+kin_gs_p95,Clutter,Gulls,0.738,medium
+kin_gs_p95,Cormorants,Geese,-0.722,medium
+kin_gs_p95,Ducks,Gulls,0.511,medium
+kin_gs_p95,Geese,Pigeons,0.522,medium
+kin_gs_p95,Geese,Songbirds,0.721,medium
+rcs_lin_cv,Birds of Prey,Cormorants,-0.53,medium
+rcs_lin_cv,Clutter,Cormorants,-0.612,medium
+rcs_lin_cv,Cormorants,Songbirds,0.524,medium
+rcs_lin_cv,Cormorants,Waders,0.575,medium
+kin_alt_min,Clutter,Cormorants,0.53,medium
+kin_alt_min,Clutter,Ducks,0.936,large
+kin_alt_min,Clutter,Gulls,0.787,medium
+kin_alt_min,Clutter,Pigeons,0.772,medium
+kin_alt_min,Clutter,Songbirds,1.293,large
+kin_alt_min,Cormorants,Ducks,0.514,medium
+kin_alt_min,Cormorants,Songbirds,0.503,medium
+kin_alt_min,Ducks,Geese,-0.782,medium
+kin_alt_min,Ducks,Pigeons,-0.563,medium
+kin_alt_min,Ducks,Waders,-0.558,medium
+kin_alt_min,Geese,Gulls,0.857,large
+kin_alt_min,Geese,Pigeons,0.678,medium
+kin_alt_min,Geese,Songbirds,1.208,large
+kin_alt_min,Gulls,Waders,-0.848,large
+kin_alt_min,Songbirds,Waders,-0.902,large
+rcs_streak_below_max,Birds of Prey,Cormorants,-0.709,medium
+rcs_streak_below_max,Birds of Prey,Geese,-0.549,medium
+rcs_streak_below_max,Clutter,Cormorants,-1.101,large
+rcs_streak_below_max,Clutter,Ducks,-0.618,medium
+rcs_streak_below_max,Clutter,Geese,-0.83,large
+rcs_streak_below_max,Clutter,Gulls,-0.591,medium
+rcs_streak_below_max,Clutter,Waders,-0.604,medium
+rcs_streak_below_max,Cormorants,Pigeons,0.999,large
+rcs_streak_below_max,Cormorants,Songbirds,0.869,large
+rcs_streak_below_max,Ducks,Pigeons,0.532,medium
+rcs_streak_below_max,Geese,Pigeons,0.788,medium
+rcs_streak_below_max,Geese,Songbirds,0.783,medium
+rcs_streak_below_max,Pigeons,Waders,-0.522,medium
+kin_accel_std,Clutter,Gulls,0.649,medium
+kin_accel_std,Ducks,Gulls,0.641,medium
+kin_katz_fd_resid,Birds of Prey,Clutter,-0.777,medium
+kin_katz_fd_resid,Birds of Prey,Cormorants,0.846,large
+kin_katz_fd_resid,Birds of Prey,Ducks,0.598,medium
+kin_katz_fd_resid,Birds of Prey,Geese,0.952,large
+kin_katz_fd_resid,Birds of Prey,Gulls,1.196,large
+kin_katz_fd_resid,Birds of Prey,Pigeons,0.841,large
+kin_katz_fd_resid,Birds of Prey,Songbirds,0.621,medium
+kin_katz_fd_resid,Birds of Prey,Waders,0.635,medium
+kin_katz_fd_resid,Clutter,Cormorants,1.101,large
+kin_katz_fd_resid,Clutter,Ducks,1.036,large
+kin_katz_fd_resid,Clutter,Geese,1.276,large
+kin_katz_fd_resid,Clutter,Gulls,2.788,large
+kin_katz_fd_resid,Clutter,Pigeons,1.321,large
+kin_katz_fd_resid,Clutter,Songbirds,1.637,large
+kin_katz_fd_resid,Clutter,Waders,1.208,large
+kin_katz_fd_resid,Ducks,Geese,0.519,medium
+kin_katz_fd_resid,Geese,Waders,-0.527,medium
+rcs_autocorr_lag15,Clutter,Cormorants,-0.526,medium
+rcs_autocorr_lag15,Clutter,Geese,-0.545,medium
+rcs_autocorr_lag15,Geese,Songbirds,0.513,medium
+rcs_diff_mean,Birds of Prey,Clutter,-0.57,medium
+rcs_diff_mean,Clutter,Geese,0.598,medium
+rcs_diff_mean,Clutter,Gulls,1.043,large
+rcs_diff_mean,Clutter,Songbirds,0.67,medium
+rcs_diff_mean,Clutter,Waders,0.603,medium
+rcs_diff_mean,Ducks,Geese,0.609,medium
+rcs_diff_mean,Ducks,Gulls,0.594,medium
+rcs_diff_mean,Ducks,Waders,0.51,medium
+rcs_streak_above_mean,Birds of Prey,Clutter,-1.09,large
+rcs_streak_above_mean,Birds of Prey,Pigeons,-0.769,medium
+rcs_streak_above_mean,Clutter,Cormorants,1.098,large
+rcs_streak_above_mean,Clutter,Ducks,0.886,large
+rcs_streak_above_mean,Clutter,Geese,1.011,large
+rcs_streak_above_mean,Clutter,Gulls,1.749,large
+rcs_streak_above_mean,Clutter,Songbirds,0.796,medium
+rcs_streak_above_mean,Clutter,Waders,0.822,large
+rcs_streak_above_mean,Cormorants,Pigeons,-0.851,large
+rcs_streak_above_mean,Cormorants,Songbirds,-0.554,medium
+rcs_streak_above_mean,Ducks,Pigeons,-0.556,medium
+rcs_streak_above_mean,Geese,Pigeons,-0.695,medium
+rcs_streak_above_mean,Gulls,Pigeons,-1.158,large
+rcs_streak_above_mean,Gulls,Songbirds,-0.697,medium
+kin_climb_streak_desc_max,Birds of Prey,Clutter,0.65,medium
+kin_climb_streak_desc_max,Birds of Prey,Pigeons,0.555,medium
+kin_climb_streak_desc_max,Clutter,Cormorants,-0.744,medium
+kin_climb_streak_desc_max,Clutter,Ducks,-0.595,medium
+kin_climb_streak_desc_max,Clutter,Geese,-0.907,large
+kin_climb_streak_desc_max,Clutter,Gulls,-0.73,medium
+kin_climb_streak_desc_max,Cormorants,Pigeons,0.508,medium
+kin_climb_streak_desc_max,Geese,Pigeons,0.832,large
+kin_climb_streak_desc_max,Geese,Songbirds,0.731,medium
+kin_climb_streak_desc_max,Gulls,Pigeons,0.642,medium
+kin_climb_streak_desc_max,Gulls,Songbirds,0.501,medium
+kin_airspeed_raw,Birds of Prey,Clutter,-1.878,large
+kin_airspeed_raw,Birds of Prey,Cormorants,-1.374,large
+kin_airspeed_raw,Birds of Prey,Ducks,-2.906,large
+kin_airspeed_raw,Birds of Prey,Geese,-2.029,large
+kin_airspeed_raw,Birds of Prey,Gulls,-0.947,large
+kin_airspeed_raw,Birds of Prey,Pigeons,-2.577,large
+kin_airspeed_raw,Birds of Prey,Songbirds,-1.198,large
+kin_airspeed_raw,Birds of Prey,Waders,-1.614,large
+kin_airspeed_raw,Clutter,Cormorants,0.837,large
+kin_airspeed_raw,Clutter,Gulls,1.808,large
+kin_airspeed_raw,Clutter,Songbirds,1.144,large
+kin_airspeed_raw,Clutter,Waders,0.602,medium
+kin_airspeed_raw,Cormorants,Ducks,-1.494,large
+kin_airspeed_raw,Cormorants,Geese,-0.72,medium
+kin_airspeed_raw,Cormorants,Pigeons,-1.156,large
+kin_airspeed_raw,Ducks,Gulls,1.828,large
+kin_airspeed_raw,Ducks,Songbirds,1.221,large
+kin_airspeed_raw,Ducks,Waders,0.732,medium
+kin_airspeed_raw,Geese,Gulls,1.286,large
+kin_airspeed_raw,Geese,Songbirds,0.744,medium
+kin_airspeed_raw,Gulls,Pigeons,-1.598,large
+kin_airspeed_raw,Gulls,Waders,-0.937,large
+kin_airspeed_raw,Pigeons,Songbirds,1.031,large
+kin_airspeed_raw,Pigeons,Waders,0.552,medium
+kin_climb_min,Cormorants,Pigeons,-0.527,medium
+kin_climb_min,Cormorants,Songbirds,-0.736,medium
+kin_gs_median_resid,Birds of Prey,Clutter,-0.554,medium
+kin_gs_median_resid,Birds of Prey,Cormorants,-2.325,large
+kin_gs_median_resid,Birds of Prey,Ducks,-3.527,large
+kin_gs_median_resid,Birds of Prey,Geese,-3.032,large
+kin_gs_median_resid,Birds of Prey,Gulls,-1.744,large
+kin_gs_median_resid,Birds of Prey,Pigeons,-3.084,large
+kin_gs_median_resid,Birds of Prey,Songbirds,-1.661,large
+kin_gs_median_resid,Birds of Prey,Waders,-2.0,large
+kin_gs_median_resid,Clutter,Cormorants,-0.765,medium
+kin_gs_median_resid,Clutter,Ducks,-1.417,large
+kin_gs_median_resid,Clutter,Geese,-1.278,large
+kin_gs_median_resid,Clutter,Pigeons,-1.309,large
+kin_gs_median_resid,Clutter,Songbirds,-0.679,medium
+kin_gs_median_resid,Clutter,Waders,-0.869,large
+kin_gs_median_resid,Cormorants,Ducks,-1.216,large
+kin_gs_median_resid,Cormorants,Geese,-0.755,medium
+kin_gs_median_resid,Cormorants,Gulls,1.32,large
+kin_gs_median_resid,Cormorants,Pigeons,-0.662,medium
+kin_gs_median_resid,Cormorants,Songbirds,0.504,medium
+kin_gs_median_resid,Ducks,Gulls,2.732,large
+kin_gs_median_resid,Ducks,Pigeons,0.551,medium
+kin_gs_median_resid,Ducks,Songbirds,1.503,large
+kin_gs_median_resid,Ducks,Waders,0.816,large
+kin_gs_median_resid,Geese,Gulls,2.267,large
+kin_gs_median_resid,Geese,Songbirds,1.188,large
+kin_gs_median_resid,Geese,Waders,0.542,medium
+kin_gs_median_resid,Gulls,Pigeons,-2.086,large
+kin_gs_median_resid,Gulls,Songbirds,-0.533,medium
+kin_gs_median_resid,Gulls,Waders,-1.326,large
+kin_gs_median_resid,Pigeons,Songbirds,1.077,large
+kin_gs_median_resid,Songbirds,Waders,-0.542,medium
+rcs_autocorr_lag5,Birds of Prey,Clutter,0.543,medium
+rcs_autocorr_lag5,Clutter,Cormorants,-0.777,medium
+rcs_autocorr_lag5,Clutter,Geese,-0.872,large
+rcs_autocorr_lag5,Clutter,Gulls,-0.65,medium
+rcs_autocorr_lag5,Cormorants,Pigeons,0.625,medium
+rcs_autocorr_lag5,Geese,Pigeons,0.734,medium
+rcs_autocorr_lag5,Geese,Songbirds,0.586,medium
+rcs_autocorr_lag5,Gulls,Pigeons,0.506,medium
+kin_frac_above_200m_resid,Birds of Prey,Songbirds,0.592,medium
+kin_frac_above_200m_resid,Clutter,Songbirds,0.651,medium
+kin_frac_above_200m_resid,Cormorants,Geese,-0.528,medium
+kin_frac_above_200m_resid,Cormorants,Waders,-0.502,medium
+kin_frac_above_200m_resid,Ducks,Geese,-0.564,medium
+kin_frac_above_200m_resid,Ducks,Waders,-0.528,medium
+kin_frac_above_200m_resid,Geese,Gulls,1.178,large
+kin_frac_above_200m_resid,Geese,Pigeons,0.682,medium
+kin_frac_above_200m_resid,Geese,Songbirds,1.119,large
+kin_frac_above_200m_resid,Gulls,Waders,-1.097,large
+kin_frac_above_200m_resid,Pigeons,Waders,-0.617,medium
+kin_frac_above_200m_resid,Songbirds,Waders,-0.967,large
+kin_alt_slope,Birds of Prey,Pigeons,-0.684,medium
+kin_alt_slope,Clutter,Gulls,0.87,large
+kin_alt_slope,Clutter,Songbirds,0.568,medium
+kin_alt_slope,Cormorants,Pigeons,-0.583,medium
+kin_alt_slope,Geese,Pigeons,-0.621,medium
+kin_alt_slope,Gulls,Pigeons,-1.062,large
+kin_alt_slope,Pigeons,Songbirds,0.808,large
+kin_turn_rate_std,Birds of Prey,Clutter,-0.771,medium
+kin_turn_rate_std,Birds of Prey,Cormorants,1.062,large
+kin_turn_rate_std,Birds of Prey,Ducks,1.041,large
+kin_turn_rate_std,Birds of Prey,Geese,0.827,large
+kin_turn_rate_std,Birds of Prey,Gulls,0.921,large
+kin_turn_rate_std,Birds of Prey,Pigeons,1.014,large
+kin_turn_rate_std,Birds of Prey,Songbirds,0.609,medium
+kin_turn_rate_std,Clutter,Cormorants,1.947,large
+kin_turn_rate_std,Clutter,Ducks,1.921,large
+kin_turn_rate_std,Clutter,Geese,1.748,large
+kin_turn_rate_std,Clutter,Gulls,1.972,large
+kin_turn_rate_std,Clutter,Pigeons,1.997,large
+kin_turn_rate_std,Clutter,Songbirds,1.577,large
+kin_turn_rate_std,Clutter,Waders,1.314,large
+kin_turn_rate_std,Cormorants,Songbirds,-0.618,medium
+kin_turn_rate_std,Cormorants,Waders,-0.604,medium
+kin_turn_rate_std,Ducks,Songbirds,-0.59,medium
+kin_turn_rate_std,Ducks,Waders,-0.575,medium
+rcs_diff_max,Cormorants,Pigeons,0.518,medium
+rcs_diff_max,Cormorants,Songbirds,0.634,medium
+rcs_diff_max,Cormorants,Waders,0.575,medium
+rcs_db_skewness,Cormorants,Geese,0.604,medium
+rcs_db_skewness,Geese,Songbirds,-0.645,medium
+kin_gs_p05_resid,Birds of Prey,Cormorants,-2.167,large
+kin_gs_p05_resid,Birds of Prey,Ducks,-2.221,large
+kin_gs_p05_resid,Birds of Prey,Geese,-1.882,large
+kin_gs_p05_resid,Birds of Prey,Gulls,-1.281,large
+kin_gs_p05_resid,Birds of Prey,Pigeons,-2.106,large
+kin_gs_p05_resid,Birds of Prey,Songbirds,-1.313,large
+kin_gs_p05_resid,Birds of Prey,Waders,-1.456,large
+kin_gs_p05_resid,Clutter,Cormorants,-1.975,large
+kin_gs_p05_resid,Clutter,Ducks,-2.053,large
+kin_gs_p05_resid,Clutter,Geese,-1.768,large
+kin_gs_p05_resid,Clutter,Gulls,-1.314,large
+kin_gs_p05_resid,Clutter,Pigeons,-2.002,large
+kin_gs_p05_resid,Clutter,Songbirds,-1.319,large
+kin_gs_p05_resid,Clutter,Waders,-1.395,large
+kin_gs_p05_resid,Cormorants,Gulls,1.203,large
+kin_gs_p05_resid,Cormorants,Songbirds,0.893,large
+kin_gs_p05_resid,Ducks,Gulls,1.473,large
+kin_gs_p05_resid,Ducks,Songbirds,1.116,large
+kin_gs_p05_resid,Ducks,Waders,0.664,medium
+kin_gs_p05_resid,Geese,Gulls,1.031,large
+kin_gs_p05_resid,Geese,Songbirds,0.737,medium
+kin_gs_p05_resid,Gulls,Pigeons,-1.171,large
+kin_gs_p05_resid,Gulls,Waders,-0.524,medium
+kin_gs_p05_resid,Pigeons,Songbirds,0.869,large

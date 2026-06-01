@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m src.features.build_features)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.features.build_features)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.features.build_features --input test.csv --output features/test_features.csv)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.models.ensemble --config C)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.models.ensemble --config D)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.features.flock_proxy)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.models.ensemble --config C --train-feats features/train_features.csv --test-feats features/test_features.csv --groups-csv train.csv)",
+      "Bash(mkdir -p outputs/config_C_flock)",
+      "Bash(cp outputs/submission_*.csv outputs/oof_*.csv outputs/ensemble_config.json outputs/config_C_flock/)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.models.ensemble --config D --train-feats features/train_features.csv --test-feats features/test_features.csv --groups-csv train.csv)",
+      "Bash(mkdir -p outputs/config_D_flock)",
+      "Bash(cp outputs/submission_*.csv outputs/oof_*.csv outputs/ensemble_config.json outputs/config_D_flock/)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.features.build_features --nrows 5)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.features.build_features --input test.csv --output features/test_features.csv --no-target)",
+      "Bash(PYTHONIOENCODING=utf-8 python -m src.models.ensemble --config E)",
+      "Bash(set PYTHONIOENCODING=utf-8)",
+      "Bash(PYTHONUTF8=1 python -m src.features.build_features --input test.csv --output features/test_features.csv)",
+      "Bash(PYTHONUTF8=1 python -m src.features.flock_proxy)",
+      "Bash(PYTHONUTF8=1 python -m src.models.ensemble --config D)",
+      "Bash(PYTHONUTF8=1 python -m src.models.ensemble --config C)",
+      "Bash(PYTHONUTF8=1 python -m src.models.ensemble --config E)",
+      "Bash(PYTHONUTF8=1 python -c \"import json; d=json.load\\(open\\(''outputs/ensemble_config.json''\\)\\); print\\(json.dumps\\(d, indent=2\\)\\)\")"
+    ]
+  }
+}

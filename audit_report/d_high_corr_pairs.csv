@@ -1,0 +1,4 @@
+feature_1,feature_2,spearman_rho
+kin_gs_autocorr_lag1,eco_flap_cruise_ratio,0.9141
+kin_turn_rate_mean,kin_frac_turns_gt30,0.9587
+eco_wing_loading_proxy,kin_gs_median_resid,0.9808
